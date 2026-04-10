@@ -13,6 +13,13 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndreyTalanin0x00.DbNullHelpers.UnitTests", "Tests\AndreyTalanin0x00.DbNullHelpers.UnitTests\AndreyTalanin0x00.DbNullHelpers.UnitTests.csproj", "{44D18E7A-DB84-41B5-8BD3-63FEB7AE4C31}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3. Solution Items", "3. Solution Items", "{0373A262-463E-489C-B43F-16DA63EEFEB8}"
+	ProjectSection(SolutionItems) = preProject
+		..\.editorconfig = ..\.editorconfig
+		..\.gitattributes = ..\.gitattributes
+		..\.gitignore = ..\.gitignore
+		..\LICENSE.md = ..\LICENSE.md
+		..\README.md = ..\README.md
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
